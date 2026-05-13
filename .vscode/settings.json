@@ -1,0 +1,6 @@
+{
+    "dataworkspace.excludedProjects": [
+        "Escape/Escape.sqlproj",
+        "Escape/Escape/Escape.sqlproj"
+    ]
+}
